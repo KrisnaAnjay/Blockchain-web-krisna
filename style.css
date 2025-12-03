@@ -1,0 +1,205 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+/* Header and Navigation Bar */
+header {
+    background: #007bff; /* Warna biru untuk Header */
+    color: white;
+    padding: 10px 0;
+    border-bottom: 5px solid #0056b3;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-start;
+    padding: 0 5%;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 0 5px;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+    border-radius: 5px 5px 0 0;
+}
+
+.navbar a:hover {
+    background-color: #0056b3;
+}
+
+/* Main Content Styling */
+main {
+    padding-top: 20px;
+}
+
+.content-section {
+    background: white;
+    margin-bottom: 20px;
+    padding: 20px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+h1, h2, h3 {
+    color: #007bff;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+}
+
+h1 {
+    font-size: 2.5em;
+    text-align: center;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* Home Section Specifics */
+#home p {
+    text-align: center;
+    font-size: 1.2em;
+    color: #555;
+}
+
+.date-time {
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 10px;
+}
+
+/* Instructions Section Specifics */
+.instructions h2 {
+    background-color: #f0f8ff;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #cceeff;
+}
+
+.instructions ol, .instructions ul {
+    margin-left: 40px;
+    margin-bottom: 15px;
+}
+
+.instructions li {
+    margin-bottom: 8px;
+}
+
+/* About Me Section Specifics */
+.about-content {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* --- Simulation Pages Styling --- */
+
+.simulation-page .container {
+    padding: 20px;
+}
+
+.simulation-area {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fafafa;
+}
+
+/* Styling for Input/Output Boxes (Hash, Block, ECC) */
+.simulation-area label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #0056b3;
+}
+
+.simulation-area textarea, .simulation-area input[type="text"], .simulation-area input[type="number"], .simulation-area select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.9em;
+    resize: vertical;
+}
+
+.output-box {
+    background-color: #e9ecef;
+    border: 1px solid #ced4da;
+    padding: 10px;
+    font-family: monospace;
+    color: #333;
+    word-break: break-all;
+    border-radius: 4px;
+    transition: background-color 0.4s ease;
+}
+
+.button-group button, .simulation-area button {
+    background-color: #28a745; /* Warna hijau untuk tombol aksi */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.simulation-area button:hover {
+    background-color: #1e7e34;
+}
+
+/* Block Chain Specific Styling */
+.block-card {
+    background-color: #fff3cd; /* Kuning muda untuk blok */
+    border: 1px solid #ffc107;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.block-card h3 {
+    margin-top: 0;
+    color: #856404;
+    border-bottom: 1px solid #ffc107;
+}
+
+/* Footer Styling */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+footer p {
+    margin: 5px 0;
+}

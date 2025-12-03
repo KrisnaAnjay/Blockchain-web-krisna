@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Belajar Blockchain - Krisna Aji Nugroho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#hash">Hash</a>
+            <a href="#block">Block</a>
+            <a href="#blockchain">Block Chain</a>
+            <a href="#ecc">ECC Signature</a>
+            <a href="#konsensus">Konsensus</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="content-section">
+            <div class="container">
+                <h1>Selamat datang di Website Belajar Blockchain</h1>
+                <p><b>Oleh: Krisna Aji Nugroho
+                    TRM A D4 - 5323600016
+                </b></p>
+                <p class="date-time" id="current-date-time"></p> </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <p>Selamat datang di Website Saya</p>
+                    <p>Nama: <b>Krisna Aji Nugroho</b></p>
+                    
+                    <h3>Kompetensi</h3>
+                    <ul>
+                        <li>Graphic Designer</li>
+                        <li>3D Modeler</li>
+                        <li>Video Editor & Videographer</li>
+                    </ul>
+
+                    <h3>Riwayat Pendidikan</h3>
+                    <ul>
+                        <li>SMK St.Louis, Surabaya 2020-2023</li>
+                        <li>Politeknik Elektronika Negeri Surabaya 2023-2027</li>
+                    </ul>
+
+                    <h3>Publikasi & Riset</h3>
+                    <p>Masih Belum Ada</p>
+
+                    <h3>Kontak</h3>
+                    <address>
+                        Kota Surabaya, Jl. Lontar
+                    </address>
+                    
+                    <div class="contact-form-placeholder">
+                        <p>ankrisna78@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="instructions" class="content-section instructions">
+            <div class="container">
+                <h2>Petunjuk Penggunaan</h2>
+                <p>Website ini dirancang untuk membantu memahami konsep dan simulasi berbagai teknik dalam **Blockchain Technology**. Ikuti langkah-langkah berikut:</p>
+                
+                <ol>
+                    <li>Klik pada bagian <b>Menu Bar</b> di bagian atas untuk memilih simulasi atau fitur yang ingin dipelajari.</li>
+                </ol>
+
+                <h3>Menu Bar yang tersedia</h3>
+                <ol>
+                    <li><b>Home</b>: Tampilan awal Website.</li>
+                    <li><b>About Me</b>: Profil pembuat Website.</li>
+                    <li><b>Hash</b>: Masukkan input teks pada area Text Input, lalu hash SHA-256 Hash akan muncul otomatis setiap kali teks diubah.</li>
+                    <li><b>Block</b>: Anda dapat mengganti nomor blok, memberi input data, serta mengatur kecepatan *mining*. Tekan tombol *Mine* untuk memulai proses *mining*. Setelah menemukan hash dengan 4 angka nol di awal, klik *Next Timestamp*, dan *Next Block* akan muncul.</li>
+                    <li><b>Block Chain</b>: Masukkan data, tekan *Mine*, *Add And Block* untuk menambah blok baru. Perhatikan bahwa <b>Previous Hash</b> pada blok baru sama dengan hash blok sebelumnya.</li>
+                    <li><b>ECC Signature</b>: Klik *Generate Key Pair* untuk membuat *Public Key* dan *Private Key*. Tulis pesan dan tekan *Sign Message* untuk menghasilkan *signature*. Gunakan *Verify Signature* untuk memeriksa validitas *signature*.</li>
+                    <li><b>Konsensus</b>: Simulasi dengan 3 user (saldo awal 100 koin). Buat transaksi, kirim, lalu tekan *Mine Semua Transaksi* untuk membuat blok baru. Jika data diubah secara manual dan tombol *Verify* ditekan, maka blok yang datanya diubah akan menjadi merah muda (*invalid*). Tekan tombol *Consensus* untuk memperbaikinya dengan mekanisme konsensus.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="hash" class="content-section simulation-page">
+            <div class="container">
+                <h2>Hash Simulation</h2>
+                <div class="simulation-area">
+                    <label for="hash-input">Input Teks:</label>
+                    <textarea id="hash-input" rows="5" placeholder="Masukkan teks di sini. SHA-256 Hash akan muncul otomatis saat teks diubah."></textarea>
+                    
+                    <h3>Output SHA-256 Hash:</h3>
+                    <div id="hash-output" class="output-box"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="block" class="content-section simulation-page">
+            <div class="container">
+                <h2>Block Simulation</h2>
+                <div class="simulation-area">
+                    <div class="block-fields">
+                        <label for="block-number">Nomor Blok:</label>
+                        <input type="text" id="block-number" value="1" readonly>
+                        
+                        <label for="block-data">Data (Input Teks):</label>
+                        <textarea id="block-data" rows="3" placeholder="Isi data block."></textarea>
+
+                        <label for="block-prev-hash">Previous Hash:</label>
+                        <input type="text" id="block-prev-hash" value="0000000000000000000000000000000000000000000000000000000000000000" readonly>
+                        
+                        <label for="block-nonce">Nonce:</label>
+                        <input type="text" id="block-nonce" value="0" readonly>
+                        
+                        <label for="block-hash">Hash:</label>
+                        <div id="block-hash" class="output-box"></div>
+                        
+                        <div class="button-group">
+                            <button id="mine-button">Mine</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="blockchain" class="content-section simulation-page">
+            <div class="container">
+                <h2>Block Chain Simulation</h2>
+                <div class="simulation-area">
+                    <p>Konten simulasi Block Chain. Di sini akan ditampilkan rantai blok.</p>
+                    
+                    <div id="chain-display">
+                    </div>
+                    
+                    <div class="new-block-input">
+                        <label for="new-block-data">Data Blok Baru:</label>
+                        <textarea id="new-block-data" rows="3"></textarea>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ecc" class="content-section simulation-page">
+            <div class="container">
+                <h2>ECC Signature Simulation</h2>
+                <div class="simulation-area">
+                    <p>Konten simulasi ECC Signature (Tanda Tangan Digital).</p>
+                    
+                    <div class="key-generation">
+                        <button id="generate-keys">Generate Key Pair</button>
+                        <label for="public-key">Public Key:</label>
+                        <textarea id="public-key" rows="2" readonly>[Public Key]</textarea>
+                        <label for="private-key">Private Key:</label>
+                        <textarea id="private-key" rows="2" readonly>[Private Key]</textarea>
+                    </div>
+
+                    <div class="signing-verification">
+                        <label for="ecc-message">Pesan:</label>
+                        <textarea id="ecc-message" rows="3"></textarea>
+                        <button id="sign-message">Sign Message</button>
+                        
+                        <label for="signature">Signature:</label>
+                        <textarea id="signature" rows="2" readonly>[Signature]</textarea>
+                        
+                        <button id="verify-signature">Verify Signature</button>
+                        <p id="verification-status">[Status Validitas Signature]</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="konsensus" class="content-section simulation-page">
+            <div class="container">
+                <h2>Konsensus Simulation</h2>
+                <div class="simulation-area">
+                    <p>Konten simulasi Konsensus (dengan 3 user).</p>
+                    
+                    <div class="user-wallets">
+                        <h3>Saldo Awal (100 Koin)</h3>
+                        <p>User A: [Saldo A]</p>
+                        <p>User B: [Saldo B]</p>
+                        <p>User C: [Saldo C]</p>
+                    </div>
+                    
+                    <div class="transaction-input">
+                        <h3>Buat Transaksi</h3>
+                        <label for="sender">Pengirim:</label>
+                        <select id="sender">[Pilihan User]</select>
+                        <label for="receiver">Penerima:</label>
+                        <select id="receiver">[Pilihan User]</select>
+                        <label for="amount">Jumlah:</label>
+                        <input type="number" id="amount" min="1">
+                        <button id="add-transaction">Tambahkan Transaksi</button>
+                    </div>
+
+                    <div class="consensus-actions">
+                        <button id="mine-all-transactions">Mine Semua Transaksi</button>
+                        <button id="consensus-button">Consensus (Perbaiki Invalid Block)</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>PENS (Politeknik Elektronika Negeri Surabaya)</p>
+            <p>Email: krisna@emailanda.ac.id</p>
+            <p>Website: [Link Profil Dosen/Pribadi Anda]</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
